@@ -1,5 +1,11 @@
 '''Alm''' is one of the two protagonists of Fire Emblem: Gaiden, Fire Emblem: Shadows of Valentia, and Sacred Echoes. A youth from a small Zofian village called Ram, he was adopted and raised by his grandfather [[Mycen]], a famous retired knight. For a short time, Mycen also acted as a foster (grand)father to [[Celica]], the other protagonist, and the two were close childhood friends.
 
+==Stats==
 WIP
 
-[[Category:Characters]] | [[Category:Characters in FE2]] | [[Category:Characters in FE15]] | [[Category:Characters from Rigel]] | [[Category:Characters from Zofia]]
+==Supports==
+WIP
+
+----
+
+[[Category:Characters]] | [[Category:Playable in Alm Route]] | [[Category:Characters in FE2]] | [[Category:Characters in FE15]] | [[Category:Characters from Rigel]] | [[Category:Characters from Zofia]]
