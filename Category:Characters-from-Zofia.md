@@ -25,6 +25,7 @@ This category lists Sacred Echoes [[characters|Category:Characters]] who are fro
 * [[Kamui]]
 * [[Atlas]]
 * [[Hyas]]
+* [[Jesse]]
 * [[Deen]]
 * [[Nomah]]
 * [[Conrad]]
